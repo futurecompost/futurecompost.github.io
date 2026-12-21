@@ -21,7 +21,5 @@ permalink: /artworks/abidance
 <div class="artwork-image-grid">
   <img src="{{ '/assets/images/_02A6108.jpg' | relative_url }}" alt="the same orange monochrome painting of a face on a black wall in a gallery with other artists work hanging with it">
   <img src="{{ '/assets/images/_02A6235.jpg' | relative_url }}" alt="the same orange monochrome painting of a face on a black wall in a gallery with other artists work hanging with it. Two people with short hair are standing in front of the wall with their backs to the camera">
-  <img src="{{ '/assets/images/detail-3.jpg' | relative_url }}" alt="Description of the third image">
-  <img src="{{ '/assets/images/detail-4.jpg' | relative_url }}" alt="Description of the fourth image">
 </div>
 </article>
