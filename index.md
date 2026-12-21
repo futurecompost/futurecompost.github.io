@@ -30,6 +30,48 @@ description: Archive of Works
     <p></p>
   </div>
   <div class="gallery">
+            <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/bite-the-hand' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/bite the hand med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Bite The Hand (that starves you)</h3><p>watercolour on paper · 2025</p></div>
+      </a>
+    </article>
+            <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/abidance' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/abidance 20x50cm.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Abidance</h3><p>oil on canvas · 2025</p></div>
+      </a>
+    </article>
+        <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/incongruence' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/charlie_incongruence 18x13cm Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Incongruence</h3><p>oil on canvas · 2025</p></div>
+      </a>
+    </article>
+        <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/glow-2' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/Glow No. 2 med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Glow 2</h3><p>oil on canvas · 2025</p></div>
+      </a>
+    </article>
+        <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/glow-1' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/glow 1 med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Glow 1</h3><p>oil on canvas · 2025</p></div>
+      </a>
+    </article>
+       <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/paradise' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/paradise Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Paradise</h3><p>oil on canvas · 2025</p></div>
+      </a>
+    </article>
+       <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/mortified' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/shame med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Mortified</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
+    </article>
      <article class="art-card">
       <a class="art-link" href="{{ '/artworks/immunity' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/immunity med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
