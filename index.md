@@ -44,7 +44,7 @@ description: Archive of Works
          alt="Describe what can be seen in the painting">
     <div class="art-caption">
       <h3>Expression of Self</h3>
-      <p>acrylic on canvas</p>
+      <p>acrylic on canvas · 2025</p>
     </div>
   </a>
 </article>
