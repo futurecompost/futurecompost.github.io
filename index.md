@@ -30,10 +30,34 @@ description: Archive of Works
     <p></p>
   </div>
   <div class="gallery">
+        <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/autoexhumation' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/autoexhumation copy Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Autoexhumation</h3><p>acrylic on wooden board · 2026</p></div>
+      </a>
+    </article>
+        <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/enmeshment' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/enmeshmentcamera30.5x30.5cm copy Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Enmeshment</h3><p>acrylic on wooden board · 2026</p></div>
+      </a>
+    </article>
+    <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/creation-of' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/creationof Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Creation Of</h3><p>acrylic on canvas · 2026</p></div>
+      </a>
+    </article>
+    <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/untitled-2026' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/untitled med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Untitled</h3><p>acrylic on canvas · 2026</p></div>
+      </a>
+    </article>
             <article class="art-card">
       <a class="art-link" href="{{ '/artworks/bite-the-hand' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/bite the hand med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
-        <div class="art-caption"><h3>Bite The Hand (that starves you)</h3><p>watercolour on paper · 2025</p></div>
+        <div class="art-caption"><h3>Bite The Hand (that starves you)</h3><p>watercolour on paper · 2026</p></div>
       </a>
     </article>
             <article class="art-card">
