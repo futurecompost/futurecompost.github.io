@@ -38,9 +38,9 @@ description: Archive of Works
       </a>
     </article>
         <article class="art-card">
-          <p class="eyebrow">more info</p>
+          <p class="eyebrow">see more</p>
       <a class="art-link" href="{{ '/artworks/autoexhumation' | relative_url }}">
-        <img class="art-image" src="{{ 'assets/images/autoexhumation copy Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <img class="art-image" src="{{ 'assets/images/autoexhumation copy Medium.jpeg' | relative_url }}" alt="A person with orange fur and long messy white hair crouches to the ground with a look on their face that could be anger, or determination. A translucent ghostly dingo stands behind them, the both stare directly at you with an unwavering gaze. The background is a deep blue and purple, with the ground an intense magenta">
         <div class="art-caption"><h3>Autoexhumation</h3><p>acrylic on wooden board · 2026</p></div>
       </a>
     </article>
