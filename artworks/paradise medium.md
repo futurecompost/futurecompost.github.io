@@ -13,11 +13,11 @@ permalink: /artworks/paradise
   <p>‘i saw paradise</p>
   <p>uncertain</p>
   <p>it filled me with fear</p>
-    <p></p>
+    <br>
   <p>another fear is birthed</p>
     <p>screaming</p>
     <p>that i might never see it again</p>
-    <p></p>
+    <br>
     <p>i decimate it</p>
     <p>sole commander of my loss'</p>
 </blockquote>
