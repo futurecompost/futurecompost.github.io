@@ -62,8 +62,11 @@ h1, h2, h3, p { margin-top: 0; }
 .about-section { position: relative; display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: center; margin: 4rem 7vw; padding: 4.5rem 5vw 3rem; border: 2px solid var(--ink); background: var(--panel); box-shadow: var(--bevel); }
 .about-section::before {
   content: 'ABOUT.TXT';
-  grid-column: 1 / -1;
-  margin: -4.5rem -5vw 2rem;
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  left: -2px;
+  margin: 0;
 }
 .about-mark { color: var(--ink); font-family: var(--serif); font-size: clamp(7rem, 16vw, 14rem); font-style: italic; line-height: 1; }
 .about-section h2 { max-width: 600px; margin-bottom: 1rem; }
@@ -89,7 +92,7 @@ h1, h2, h3, p { margin-top: 0; }
   .art-caption { display: block; }
   .art-caption p { margin-top: .3rem; text-align: left; }
   .about-section { grid-template-columns: 1fr; gap: 1rem; margin: 3rem 5vw; padding: 4rem 5vw 2.5rem; }
-  .about-section::before { margin: -4rem -5vw 1.5rem; }
+  .about-section::before { margin: 0; }
   .about-mark { font-size: 7rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
