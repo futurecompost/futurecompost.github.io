@@ -31,6 +31,12 @@ description: Archive of Works
   </div>
   <div class="gallery">
         <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/stay-strapped-1' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/Charlie-1_1B3A0523 SEP 26_cropped_72dpi copy Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Stay Strapped 1</h3><p>acrylic on canvas · 2026</p></div>
+      </a>
+    </article>
+        <article class="art-card">
       <a class="art-link" href="{{ '/artworks/autoexhumation' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/autoexhumation copy Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
         <div class="art-caption"><h3>Autoexhumation</h3><p>acrylic on wooden board · 2026</p></div>
