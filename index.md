@@ -98,10 +98,9 @@ description: Archive of Works
       </a>
     </article>
        <article class="art-card">
-         <p class="eyebrow">see more</p>
       <a class="art-link" href="{{ '/artworks/paradise' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/paradise Medium.jpeg' | relative_url }}" alt="A close up of a person looking to their right at the viewer. Their arm is crossed over to hide the bottom half of their face, and their hand rests on their own shoulder. The person is all in oranges and yellows, and the background is green and blue. They have short, wavy hair that is a little bit longer than a pixie cut">
-        <div class="art-caption"><h3>Paradise</h3><p>oil on canvas · 2025</p></div>
+        <div class="art-caption"><div><h3>Paradise</h3><a class="eyebrow">more info</a></div><p>oil on canvas · 2025</p></div>
       </a>
     </article>
        <article class="art-card">
