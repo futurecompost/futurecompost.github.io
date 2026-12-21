@@ -19,6 +19,7 @@ permalink: /contact/
       <div class="contact-links">
         <a class="text-link" href="https://instagram.com/future_compost_">@future_compost_ <span aria-hidden="true">↗</span></a>
       </div>
+    </div>
        <div class="contact-group">
       <h2>Jump Left</h2>
       <div class="contact-links">
