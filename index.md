@@ -38,7 +38,7 @@ description: Archive of Works
       <div class="art-caption"><h3>Little Still Life</h3><p>Watercolor on paper · 2024</p></div>
     </article>
     <article class="art-card">
-  <a class="art-link" href="{{ 'assets/images/expression of self med.jpg' | relative_url }}">
+  <a class="art-link" href="{{ 'artworks/expression of self med.md' | relative_url }}">
     <img class="art-image"
          src="{{ 'assets/images/expression of self med.jpg' | relative_url }}"
          alt="Describe what can be seen in the painting">
