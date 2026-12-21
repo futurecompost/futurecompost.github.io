@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Art portfolio
-description: Selected paintings and creative work by Charlie.
+title: Hey Charlie Paints
+description: Archive of Works
 ---
 
 <section class="hero" aria-labelledby="hero-title">
-  <p class="eyebrow">A little color for your day</p>
-  <h1 id="hero-title">Hello, I’m Charlie.<br><span>I make things</span> with paint.</h1>
+  <p class="eyebrow">seeking connection through expression </p>
+  <h1 id="hero-title">Charlie.<br><span>I make things</span> with paint.</h1>
   <p class="intro">Welcome to my corner of the internet — a collection of paintings, experiments, and happy accidents.</p>
   <a class="button" href="#gallery">Explore my work <span aria-hidden="true">↓</span></a>
   <span class="hero-mark" aria-hidden="true">✳</span>
@@ -46,6 +46,6 @@ description: Selected paintings and creative work by Charlie.
     <p class="eyebrow">A bit about me</p>
     <h2 id="about-title">Painting is how I pay attention.</h2>
     <p>I’m Charlie, an artist who loves color, everyday details, and the stories hiding in ordinary things. This portfolio is a growing collection of what I’ve been making lately.</p>
-    <a class="text-link" href="mailto:hello@example.com">Say hello <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="mailto:heychariepaints@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
   </div>
 </section>
