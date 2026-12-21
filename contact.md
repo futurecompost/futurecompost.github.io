@@ -4,7 +4,7 @@ title: Contact
 permalink: /contact
 ---
 
-<section class="about-section contact-section" aria-labelledby="about-title">
+<section class="contact-section" aria-labelledby="about-title">
   <div>
     <h1 id="about-title">Email</h1>
     <p>
