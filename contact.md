@@ -22,7 +22,7 @@ permalink: /contact/
        <div class="contact-group">
       <h2>Jump Left</h2>
       <div class="contact-links">
-        <a class="text-link" href="[https://www.jumpleft.com.au/contact]">Jump Left<span aria-hidden="true">↗</span></a>
+        <a class="text-link" href="https://www.jumpleft.com.au/contact">Jump Left<span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </div>
