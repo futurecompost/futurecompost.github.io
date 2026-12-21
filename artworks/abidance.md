@@ -18,4 +18,8 @@ permalink: /artworks/abidance
   <br>
   <p>this self portrait is an exploration of desire to assimilate in order to achieve connection, even if it goes against my true nature and feels like a violation of autonomy.</p>
 <p>my fingers pull my face into a smile so that i may perform for others, my abject failure to naturally mirror creates more distance.</p>
+  <img src="{{ 'assets/images/_02A6108.jpg' | relative_url }}"
+       alt="orange monochrome painting of a face. Close up cut of the side of a persons face, with fingers digging in and dragging them into a smile">
+    <img src="{{ 'assets/images/_02A6235.jpg' | relative_url }}"
+       alt="orange monochrome painting of a face. Close up cut of the side of a persons face, with fingers digging in and dragging them into a smile">
 </article>
