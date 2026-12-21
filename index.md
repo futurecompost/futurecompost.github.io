@@ -9,7 +9,7 @@ description: Archive of Works
   <h1 id="hero-title">Charlie.<br><span>I make things</span> with paint.</h1>
   <p class="intro">Welcome to my corner of the internet — a collection of paintings, experiments, and happy accidents.</p>
   <a class="button" href="#gallery">Explore my work <span aria-hidden="true">↓</span></a>
-  <span class="hero-mark" aria-hidden="true">✳</span>
+  <span class="hero-mark" aria-hidden="true">f̝̝̍̿ũ̯̟͂t̮̤͊̃ü̙̮̑r̝̟͒͌e̙̟̍͂ c̯̜̎͒õ̞̮̅m̪̮̄͋p̖̭͂̊o̩̪͑̑s̟̪̅̑ẗ̝̪́͋</span>
 </section>
 
 <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
