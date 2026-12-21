@@ -11,5 +11,5 @@ permalink: /artworks/released/
        alt="Describe what can be seen in the painting">
   <p> I am interested in the shape we take when we are observed and what it means to be seen and unseen.</p>
   <p>I explore how being observed as an autistic person requires me to hold a particular shape in an effort to imitate life. This piece considers the release and collapse when not monitored by the eyes of others.</p>
-  <p>These bodies do not adhere to the rules of scale or time.</p>
+  <p>My body does not adhere to the rules of scale or time.</p>
 </article>
