@@ -13,7 +13,6 @@ description: Archive of Works
 </section>
 
 <section class="about-section" id="about" aria-labelledby="about-title">
-  <div class="about-mark" aria-hidden="true">C<span>.</span></div>
   <div>
     <p class="eyebrow">A bit about me</p>
     <h2 id="about-title">Painting is how I pay attention.</h2>
