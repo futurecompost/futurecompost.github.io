@@ -38,6 +38,7 @@ description: Archive of Works
       </a>
     </article>
         <article class="art-card">
+          <p class="eyebrow">more info</p>
       <a class="art-link" href="{{ '/artworks/autoexhumation' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/autoexhumation copy Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
         <div class="art-caption"><h3>Autoexhumation</h3><p>acrylic on wooden board · 2026</p></div>
