@@ -74,10 +74,9 @@ description: Archive of Works
       </a>
     </article>
             <article class="art-card">
-              <p class="eyebrow">see more</p>
       <a class="art-link" href="{{ '/artworks/abidance' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/abidance med.jpg' | relative_url }}" alt="orange monochrome painting of a face. Close up cut of the side of a persons face, with fingers digging in and dragging them into a smile">
-        <div class="art-caption"><h3>Abidance</h3><p>oil on canvas · 2025</p></div>
+        <div class="art-caption"><div><h3>Abidance</h3><a class="eyebrow">more info</a></div><p>oil on canvas · 2025</p></div>
       </a>
     </article>
         <article class="art-card">
