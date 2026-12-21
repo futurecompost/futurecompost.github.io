@@ -56,9 +56,11 @@ h1, h2, h3, p { margin-top: 0; }
 .art-four { background: linear-gradient(135deg, #e0a383, #f3d9aa 48%, #738f84); }
 .art-four::before { width: 36%; height: 48%; left: 31%; bottom: 14%; border-radius: 48% 48% 12% 12%; background: #cb6047; transform: rotate(9deg); }
 .art-four::after { width: 12%; height: 27%; left: 52%; top: 18%; border-radius: 100% 0 100% 0; background: #607955; transform: rotate(25deg); }
-.art-caption { display: flex; justify-content: space-between; gap: .5rem; align-items: baseline; padding: .7rem .25rem .2rem; }
+.art-caption { display: flex; justify-content: space-between; gap: .5rem; align-items: flex-start; padding: .7rem .25rem .2rem; }
+.art-caption > div, .art-caption > h3 { flex: 1 1 auto; min-width: 0; text-align: left; }
 .art-caption h3 { margin: 0; font-family: var(--serif); font-size: 1.1rem; }
-.art-caption p { margin: 0; color: var(--muted); font-size: .72rem; text-align: right; }
+.art-caption > p { flex: 0 1 auto; max-width: 48%; margin: 0; color: var(--muted); font-size: .72rem; text-align: right; }
+.art-caption .eyebrow { display: block; margin: .35rem 0 0; text-align: left; }
 .about-section { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 3rem; align-items: center; margin: 4rem 7vw; padding: 4.5rem 5vw 3rem; border: 2px solid var(--ink); background: var(--panel); box-shadow: var(--bevel); }
 .about-section::before {
   content: 'ABOUT.TXT';
@@ -92,8 +94,9 @@ h1, h2, h3, p { margin-top: 0; }
   .section-heading { display: block; }
   .section-heading > p { margin-top: 1rem; }
   .gallery { gap: 1.5rem 1rem; }
-  .art-caption { display: block; }
-  .art-caption p { margin-top: .3rem; text-align: left; }
+  .art-caption { gap: .35rem; }
+  .art-caption > p { max-width: 48%; font-size: .68rem; }
+  .art-caption h3 { font-size: 1rem; }
   .about-section { grid-template-columns: 1fr; gap: 1rem; margin: 3rem 5vw; padding: 4rem 5vw 2.5rem; }
   .about-section::before { margin: 0; }
   .about-mark { font-size: 7rem; }
