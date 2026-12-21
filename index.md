@@ -38,7 +38,7 @@ description: Archive of Works
     </article>
             <article class="art-card">
       <a class="art-link" href="{{ '/artworks/abidance' | relative_url }}">
-        <img class="art-image" src="{{ 'assets/images/abidance 20x50cm.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <img class="art-image" src="{{ 'assets/images/abidance med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
         <div class="art-caption"><h3>Abidance</h3><p>oil on canvas · 2025</p></div>
       </a>
     </article>
