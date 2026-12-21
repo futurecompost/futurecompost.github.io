@@ -5,7 +5,7 @@ description: Archive of Works
 ---
 
 <section class="hero" aria-labelledby="hero-title">
-  <p class="eyebrow">seeking connection</p>
+  <p class="eyebrow">seeking</p>
   <h1 id="hero-title">Charlie.<br><span></span></h1>
   <p class="intro"></p>
   <a class="button" href="#gallery">archive <span aria-hidden="true">↓</span></a>
