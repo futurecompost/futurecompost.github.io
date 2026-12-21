@@ -5,6 +5,9 @@ baseurl: ""
 
 markdown: kramdown
 plugins: []
+include:
+  - assets/images/_02A6108.jpg
+  - assets/images/_02A6235.jpg
 exclude:
   - README.md
   - Gemfile
