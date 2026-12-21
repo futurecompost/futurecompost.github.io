@@ -13,5 +13,7 @@ permalink: /artworks/abidance
 <p>by my own hooks</p>
 <p>it's still not right,</p>
 <p>is it?'</p>
-  
+  <br>
+  <p>this self portrait is an exploration of desire to assimilate in order to achieve connection, even if it goes against my true nature and feels like a violation of autonomy.</p>
+<p>my fingers pull my face into a smile so that i may perform for others, my abject failure to naturally mirror creates more distance.</p>
 </article>
