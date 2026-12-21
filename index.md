@@ -58,7 +58,13 @@ description: Archive of Works
     <article class="art-card">
       <a class="art-link" href="{{ '/artworks/creation-of' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/creationof Medium.jpeg' | relative_url }}" alt="a pink hand covered in fur is in the centre of the painting. it's reaching upward for something unseen. the background is teal and green">
-        <div class="art-caption"><div><h3>Creation Of</h3><a class="eyebrow">more info</a></div><p>acrylic on canvas · 2026</p></div>
+        <div class="art-caption">
+          <div>
+            <h3>Creation Of</h3>
+            <a class="eyebrow">more info</a>
+          </div>
+          <p>acrylic on canvas · 2026</p>
+        </div>
       </a>
     </article>
     <article class="art-card">
@@ -70,13 +76,24 @@ description: Archive of Works
             <article class="art-card">
       <a class="art-link" href="{{ '/artworks/bite-the-hand' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/bite the hand med.jpg' | relative_url }}" alt="A green wolf is caught by many strings of red barbed wire. The wolf is struggling against the binds, skinny and hungry with ribs showing, and saliva leaving its mouth. He has large teeth and claws, but weak from hunger and caught in the barbed wire, they're of no use. The background is mottled yellow, orange and red.">
-        <div class="art-caption"><div><h3>Bite The Hand (that starves you)</h3><a class="eyebrow">more info</a></div><p>watercolour on paper · 2026</p></div>
+        <div class="art-caption">
+          <div>
+            <h3>Bite The Hand (that starves you)</h3>
+            <a class="eyebrow">more info</a></div>
+          <p>watercolour on paper · 2026</p>
+        </div>
       </a>
     </article>
             <article class="art-card">
       <a class="art-link" href="{{ '/artworks/abidance' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/abidance med.jpg' | relative_url }}" alt="orange monochrome painting of a face. Close up cut of the side of a persons face, with fingers digging in and dragging them into a smile">
-        <div class="art-caption"><div><h3>Abidance</h3><a class="eyebrow">more info</a></div><p>oil on canvas · 2025</p></div>
+        <div class="art-caption">
+          <div>
+            <h3>Abidance</h3>
+            <a class="eyebrow">more info</a>
+          </div>
+          <p>oil on canvas · 2025</p>
+        </div>
       </a>
     </article>
         <article class="art-card">
@@ -100,7 +117,13 @@ description: Archive of Works
        <article class="art-card">
       <a class="art-link" href="{{ '/artworks/paradise' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/paradise Medium.jpeg' | relative_url }}" alt="A close up of a person looking to their right at the viewer. Their arm is crossed over to hide the bottom half of their face, and their hand rests on their own shoulder. The person is all in oranges and yellows, and the background is green and blue. They have short, wavy hair that is a little bit longer than a pixie cut">
-        <div class="art-caption"><div><h3>Paradise</h3><a class="eyebrow">more info</a></div><p>oil on canvas · 2025</p></div>
+        <div class="art-caption">
+          <div>
+            <h3>Paradise</h3>
+            <a class="eyebrow">more info</a>
+          </div>
+          <p>oil on canvas · 2025</p>
+        </div>
       </a>
     </article>
        <article class="art-card">
