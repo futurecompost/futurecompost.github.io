@@ -139,3 +139,20 @@ h1, h2, h3, p { margin-top: 0; }
 .contact-section::before {
   content: 'CONTACT.TXT';
 }
+.artwork-image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.artwork-image-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 600px) {
+  .artwork-image-grid {
+    grid-template-columns: 1fr;
+  }
+}
