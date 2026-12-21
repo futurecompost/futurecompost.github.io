@@ -56,10 +56,9 @@ description: Archive of Works
       </a>
     </article>
     <article class="art-card">
-      <p class="eyebrow">see more</p>
       <a class="art-link" href="{{ '/artworks/creation-of' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/creationof Medium.jpeg' | relative_url }}" alt="a pink hand covered in fur is in the centre of the painting. it's reaching upward for something unseen. the background is teal and green">
-        <div class="art-caption"><h3>Creation Of</h3><p>acrylic on canvas · 2026</p></div>
+        <div class="art-caption"><div><h3>Creation Of</h3><a class="eyebrow">more info</a></div><p>acrylic on canvas · 2026</p></div>
       </a>
     </article>
     <article class="art-card">
