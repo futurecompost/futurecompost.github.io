@@ -32,11 +32,28 @@ description: Archive of Works
     <article class="art-card">
       <div class="art-placeholder art-three" role="img" aria-label="Artwork image placeholder, replace with your painting"></div>
       <div class="art-caption"><h3>Things Growing</h3><p>Oil on canvas · 2025</p></div>
-    </article>
-    <article class="art-card">
-      <div class="art-placeholder art-four" role="img" aria-label="Artwork image placeholder, replace with your painting"></div>
-      <div class="art-caption"><h3>Little Still Life</h3><p>Watercolor on paper · 2024</p></div>
-    </article>
+        <article class="art-card">
+  <a class="art-link" href="{{ 'artworks/rejection of self med.md' | relative_url }}">
+    <img class="art-image"
+         src="{{ 'assets/images/rejection of self med.jpg' | relative_url }}"
+         alt="Describe what can be seen in the painting">
+    <div class="art-caption">
+      <h3>Rejection of Self</h3>
+      <p>acrylic on canvas · 2025</p>
+    </div>
+  </a>
+</article>
+        <article class="art-card">
+  <a class="art-link" href="{{ 'artworks/extension of self med.md' | relative_url }}">
+    <img class="art-image"
+         src="{{ 'assets/images/extension of self med.jpg' | relative_url }}"
+         alt="Describe what can be seen in the painting">
+    <div class="art-caption">
+      <h3>Extension of Self</h3>
+      <p>acrylic on canvas · 2025</p>
+    </div>
+  </a>
+</article>
     <article class="art-card">
   <a class="art-link" href="{{ 'artworks/expression of self med.md' | relative_url }}">
     <img class="art-image"
