@@ -12,16 +12,6 @@ description: Archive of Works
   <span class="hero-mark" aria-hidden="true"></span>
 </section>
 
-<section class="about-section" id="about" aria-labelledby="about-title">
-  <div class="about-mark" aria-hidden="true">C<span>.</span></div>
-  <div>
-    <p class="eyebrow">A bit about me</p>
-    <h2 id="about-title">Painting is how I pay attention.</h2>
-    <p>I’m Charlie, an artist who loves color, everyday details, and the stories hiding in ordinary things. This portfolio is a growing collection of what I’ve been making lately.</p>
-    <a class="text-link" href="mailto:heychariepaints@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
-  </div>
-</section>
-
 <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
   <div class="section-heading">
     <div>
@@ -35,61 +25,45 @@ description: Archive of Works
       <div class="art-placeholder art-one" role="img" aria-label="Artwork image placeholder, replace with your painting"></div>
       <div class="art-caption"><h3>Sunroom Study</h3><p>Acrylic on canvas · 2026</p></div>
     </article>
- <article class="art-card">
-  <a class="art-link" href="{{ 'artworks/dissociation.md' | relative_url }}">
-    <img class="art-image"
-         src="{{ 'assets/images/dissociation Medium.jpeg' | relative_url }}"
-         alt="Describe what can be seen in the painting">
-    <div class="art-caption">
-      <h3>Dissociation</h3>
-      <p>acrylic on canvas · 2025</p>
-    </div>
-  </a>
-</article>
-     <article class="art-card">
-  <a class="art-link" href="{{ 'artworks/intimacy.md' | relative_url }}">
-    <img class="art-image"
-         src="{{ 'assets/images/intimacy med.jpg' | relative_url }}"
-         alt="Describe what can be seen in the painting">
-    <div class="art-caption">
-      <h3>Intimacy</h3>
-      <p>acrylic on canvas · 2025</p>
-    </div>
-  </a>
-</article>
-        <article class="art-card">
-  <a class="art-link" href="{{ 'artworks/rejection of self med.md' | relative_url }}">
-    <img class="art-image"
-         src="{{ 'assets/images/rejection of self med.jpg' | relative_url }}"
-         alt="Describe what can be seen in the painting">
-    <div class="art-caption">
-      <h3>Rejection of Self</h3>
-      <p>acrylic on canvas · 2025</p>
-    </div>
-  </a>
-</article>
-        <article class="art-card">
-  <a class="art-link" href="{{ 'artworks/extension of self med.md' | relative_url }}">
-    <img class="art-image"
-         src="{{ 'assets/images/extension of self med.jpg' | relative_url }}"
-         alt="Describe what can be seen in the painting">
-    <div class="art-caption">
-      <h3>Extension of Self</h3>
-      <p>acrylic on canvas · 2025</p>
-    </div>
-  </a>
-</article>
     <article class="art-card">
-  <a class="art-link" href="{{ 'artworks/expression of self med.md' | relative_url }}">
-    <img class="art-image"
-         src="{{ 'assets/images/expression of self med.jpg' | relative_url }}"
-         alt="Describe what can be seen in the painting">
-    <div class="art-caption">
-      <h3>Expression of Self</h3>
-      <p>acrylic on canvas · 2025</p>
-    </div>
-  </a>
-</article>
+      <a class="art-link" href="{{ '/artworks/dissociation/' | relative_url }}">
+        <img class="art-image" src="{{ '/assets/images/dissociation Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Dissociation</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
+    </article>
+    <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/intimacy/' | relative_url }}">
+        <img class="art-image" src="{{ '/assets/images/intimacy med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Intimacy</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
+    </article>
+    <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/rejection-of-self/' | relative_url }}">
+        <img class="art-image" src="{{ '/assets/images/rejection of self med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Rejection of Self</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
+    </article>
+    <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/extension-of-self/' | relative_url }}">
+        <img class="art-image" src="{{ '/assets/images/extension of self med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Extension of Self</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
+    </article>
+    <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/expression-of-self/' | relative_url }}">
+        <img class="art-image" src="{{ '/assets/images/expression of self med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Expression of Self</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
+    </article>
   </div>
 </section>
 
+<section class="about-section" id="about" aria-labelledby="about-title">
+  <div class="about-mark" aria-hidden="true">C<span>.</span></div>
+  <div>
+    <p class="eyebrow">A bit about me</p>
+    <h2 id="about-title">Painting is how I pay attention.</h2>
+    <p>I’m Charlie, an artist who loves color, everyday details, and the stories hiding in ordinary things. This portfolio is a growing collection of what I’ve been making lately.</p>
+    <a class="text-link" href="mailto:heychariepaints@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
