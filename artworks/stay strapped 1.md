@@ -5,7 +5,7 @@ permalink: /artworks/stay-strapped-1
 ---
 
 <article class="artwork-detail">
-  <p class="eyebrow">Acrylic on canvas · 20cm x 20cm · July 2026</p>
+  <p class="eyebrow">Acrylic on canvas · 20cm x 20cm · September 2026</p>
   <h1>Stay Strapped 1</h1>
   <img src="{{ 'assets/images/Charlie-1_1B3A0523 SEP 26_cropped_72dpi copy Medium.jpeg' | relative_url }}"
        alt="Describe what can be seen in the painting">
