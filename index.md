@@ -37,6 +37,17 @@ description: Archive of Works
       <div class="art-placeholder art-four" role="img" aria-label="Artwork image placeholder, replace with your painting"></div>
       <div class="art-caption"><h3>Little Still Life</h3><p>Watercolor on paper · 2024</p></div>
     </article>
+    <article class="art-card">
+  <a class="art-link" href="{{ 'assets/images/expression of self med.jpg' | relative_url }}">
+    <img class="art-image"
+         src="{{ 'assets/images/expression of self med.jpg' | relative_url }}"
+         alt="Describe what can be seen in the painting">
+    <div class="art-caption">
+      <h3>Expression of Self</h3>
+      <p>acrylic on canvas</p>
+    </div>
+  </a>
+</article>
   </div>
 </section>
 
