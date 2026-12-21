@@ -12,6 +12,16 @@ description: Archive of Works
   <span class="hero-mark" aria-hidden="true"></span>
 </section>
 
+<section class="about-section" id="about" aria-labelledby="about-title">
+  <div class="about-mark" aria-hidden="true">C<span>.</span></div>
+  <div>
+    <p class="eyebrow">A bit about me</p>
+    <h2 id="about-title">Painting is how I pay attention.</h2>
+    <p>I’m Charlie, an artist who loves color, everyday details, and the stories hiding in ordinary things. This portfolio is a growing collection of what I’ve been making lately.</p>
+    <a class="text-link" href="mailto:heychariepaints@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
 <section class="gallery-section" id="gallery" aria-labelledby="gallery-title">
   <div class="section-heading">
     <div>
@@ -83,12 +93,3 @@ description: Archive of Works
   </div>
 </section>
 
-<section class="about-section" id="about" aria-labelledby="about-title">
-  <div class="about-mark" aria-hidden="true">C<span>.</span></div>
-  <div>
-    <p class="eyebrow">A bit about me</p>
-    <h2 id="about-title">Painting is how I pay attention.</h2>
-    <p>I’m Charlie, an artist who loves color, everyday details, and the stories hiding in ordinary things. This portfolio is a growing collection of what I’ve been making lately.</p>
-    <a class="text-link" href="mailto:heychariepaints@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
-  </div>
-</section>
