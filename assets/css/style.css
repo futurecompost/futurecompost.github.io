@@ -38,7 +38,7 @@ h1, h2, h3, p { margin-top: 0; }
 .button { position: relative; z-index: 1; background: var(--accent); color: #2f251f; }
 .hero-mark { position: absolute; right: 7vw; bottom: 1rem; color: #edc982; font-size: clamp(5rem, 13vw, 12rem); transform: rotate(-12deg); }
 .gallery-section { position: relative; padding: 4rem 7vw 6rem; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); background: var(--gallery); }
-.gallery-section::before { content: 'C:\\MY ART\\GALLERY'; margin: -4rem -7vw 2.5rem; padding: .45rem 7vw; }
+.gallery-section::before { content: 'C:\\ARCHIVE\\GALLERY'; margin: -4rem -7vw 2.5rem; padding: .45rem 7vw; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 2rem; }
 .section-heading h2, .about-section h2 { margin-bottom: 0; font-family: var(--serif); font-size: clamp(2.5rem, 5vw, 4rem); letter-spacing: -.04em; }
 .section-heading > p { max-width: 260px; margin: 0 0 .4rem; color: var(--muted); line-height: 1.6; }
