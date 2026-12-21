@@ -30,9 +30,29 @@ description: Archive of Works
     <p></p>
   </div>
   <div class="gallery">
+     <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/immunity' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/immunity med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Immunity</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
+    </article>
     <article class="art-card">
-      <div class="art-placeholder art-one" role="img" aria-label="Artwork image placeholder, replace with your painting"></div>
-      <div class="art-caption"><h3>Sunroom Study</h3><p>Acrylic on canvas · 2026</p></div>
+      <a class="art-link" href="{{ '/artworks/indifference' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/indifference med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Indifference</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
+    </article>
+    <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/offerings' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/offerings med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Offerings</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
+    </article>
+ <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/the-fair/' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/the fair copy med.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>The Fair</h3><p>acrylic on canvas · 2025</p></div>
+      </a>
     </article>
     <article class="art-card">
       <a class="art-link" href="{{ '/artworks/dissociation/' | relative_url }}">
