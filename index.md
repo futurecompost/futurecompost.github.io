@@ -25,13 +25,28 @@ description: Archive of Works
       <div class="art-placeholder art-one" role="img" aria-label="Artwork image placeholder, replace with your painting"></div>
       <div class="art-caption"><h3>Sunroom Study</h3><p>Acrylic on canvas · 2026</p></div>
     </article>
-    <article class="art-card">
-      <div class="art-placeholder art-two" role="img" aria-label="Artwork image placeholder, replace with your painting"></div>
-      <div class="art-caption"><h3>Blue Hour</h3><p>Gouache on paper · 2025</p></div>
-    </article>
-    <article class="art-card">
-      <div class="art-placeholder art-three" role="img" aria-label="Artwork image placeholder, replace with your painting"></div>
-      <div class="art-caption"><h3>Things Growing</h3><p>Oil on canvas · 2025</p></div>
+ <article class="art-card">
+  <a class="art-link" href="{{ 'artworks/dissociation.md' | relative_url }}">
+    <img class="art-image"
+         src="{{ 'assets/images/dissociation Medium.jpeg' | relative_url }}"
+         alt="Describe what can be seen in the painting">
+    <div class="art-caption">
+      <h3>Dissociation</h3>
+      <p>acrylic on canvas · 2025</p>
+    </div>
+  </a>
+</article>
+     <article class="art-card">
+  <a class="art-link" href="{{ 'artworks/intimacy.md' | relative_url }}">
+    <img class="art-image"
+         src="{{ 'assets/images/intimacy med.jpg' | relative_url }}"
+         alt="Describe what can be seen in the painting">
+    <div class="art-caption">
+      <h3>Intimacy</h3>
+      <p>acrylic on canvas · 2025</p>
+    </div>
+  </a>
+</article>
         <article class="art-card">
   <a class="art-link" href="{{ 'artworks/rejection of self med.md' | relative_url }}">
     <img class="art-image"
