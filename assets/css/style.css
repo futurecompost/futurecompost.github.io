@@ -60,7 +60,11 @@ h1, h2, h3, p { margin-top: 0; }
 .art-caption h3 { margin: 0; font-family: var(--serif); font-size: 1.2rem; }
 .art-caption p { margin: 0; color: var(--muted); font-size: .78rem; text-align: right; }
 .about-section { position: relative; display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: center; margin: 4rem 7vw; padding: 4.5rem 5vw 3rem; border: 2px solid var(--ink); background: var(--panel); box-shadow: var(--bevel); }
-.about-section::before { content: 'ABOUT.TXT'; margin: -4.5rem -5vw 2rem; }
+.about-section::before {
+  content: 'ABOUT.TXT';
+  grid-column: 1 / -1;
+  margin: -4.5rem -5vw 2rem;
+}
 .about-mark { color: var(--ink); font-family: var(--serif); font-size: clamp(7rem, 16vw, 14rem); font-style: italic; line-height: 1; }
 .about-section h2 { max-width: 600px; margin-bottom: 1rem; }
 .about-section div:last-child > p:not(.eyebrow) { max-width: 580px; color: var(--muted); line-height: 1.8; }
