@@ -16,8 +16,8 @@ permalink: /artworks/abidance
   <p>is it?’</p>
 </blockquote>
   <br>
-  <p>this self portrait is an exploration of desire to assimilate in order to achieve connection, even if it goes against my true nature and feels like a violation of autonomy.</p>
-<p>my fingers pull my face into a smile so that i may perform for others, my abject failure to naturally mirror creates more distance.</p>
+  <p>Charlie's self portrait is an exploration of desire to assimilate in order to achieve connection, even if it goes against their true nature and feels like a violation of autonomy.</p>
+<p>A depiction of fingers grasping their face to aid a performance, and accompanied words highlighting an abject failure to naturally mirror.</p>
 <div class="artwork-image-grid">
   <img src="{{ '/assets/images/02A6108.jpg' | relative_url }}" alt="the same orange monochrome painting of a face on a black wall in a gallery with other artists work hanging with it">
   <img src="{{ '/assets/images/02A6235.jpg' | relative_url }}" alt="the same orange monochrome painting of a face on a black wall in a gallery with other artists work hanging with it. Two people with short hair are standing in front of the wall with their backs to the camera">
