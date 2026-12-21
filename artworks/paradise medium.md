@@ -19,7 +19,7 @@ permalink: /artworks/paradise
     <p>that i might never see it again</p>
     <p></p>
     <p>i decimate it</p>
-    <p>sole commander of my loss</p>
+    <p>sole commander of my loss'</p>
 </blockquote>
   <br>
   <p>this self portrait explores the visceral horror of kindness, and the desire for control that leads one to burn it down.</p>
