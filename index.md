@@ -5,7 +5,7 @@ description: Archive of Works
 ---
 
 <section class="hero" aria-labelledby="hero-title">
-  <p class="eyebrow">seeking connection through expression </p>
+  <p class="eyebrow">seeking connection</p>
   <h1 id="hero-title">Charlie.<br><span></span></h1>
   <p class="intro"></p>
   <a class="button" href="#gallery">archive <span aria-hidden="true">↓</span></a>
@@ -14,9 +14,9 @@ description: Archive of Works
 
 <section class="about-section" id="about" aria-labelledby="about-title">
   <div>
-    <p class="eyebrow">A bit about me</p>
-    <h2 id="about-title">Painting is how I pay attention.</h2>
-    <p>I’m Charlie, an artist who loves color, everyday details, and the stories hiding in ordinary things. This portfolio is a growing collection of what I’ve been making lately.</p>
+    <h2 id="about-title">About</h2>
+    <p>Self-taught Wiradjuri artist living and making on the unceded land of Wurundjeri Woi-wurrung people. I have been creating art since childhood, and in 2025 I shared my work with the public for the first time. 
+    I am exploring the terror of connection, somatic symbiosis and the reality of transformation.</p>
     <a class="text-link" href="mailto:heychariepaints@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
   </div>
 </section>
