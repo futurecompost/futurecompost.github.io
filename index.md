@@ -6,9 +6,9 @@ description: Archive of Works
 
 <section class="hero" aria-labelledby="hero-title">
   <p class="eyebrow">seeking connection through expression </p>
-  <h1 id="hero-title">Charlie.<br><span>I make things</span> with paint.</h1>
-  <p class="intro">Welcome to my corner of the internet — a collection of paintings, experiments, and happy accidents.</p>
-  <a class="button" href="#gallery">Explore my work <span aria-hidden="true">↓</span></a>
+  <h1 id="hero-title">Charlie.<br><span></span></h1>
+  <p class="intro"></p>
+  <a class="button" href="#gallery">archive <span aria-hidden="true">↓</span></a>
   <span class="hero-mark" aria-hidden="true"></span>
 </section>
 
