@@ -9,7 +9,7 @@ permalink: /artworks/autoexhumation
   <h1>Autoexhumation</h1>
    <a class="text-link" href="https://www.jumpleft.com.au/multiplicity-artwork-2026/p/charlie-autoexhumation-2026">exhibiting here<span aria-hidden="true">↗</span></a>
   <p></p>
-  <img src="{{ 'assets/images/autoexhumation copy Medium.jpeg' | relative_url }}"
+  <img src="{{ 'assets/images/autoexhumation copy.jpg' | relative_url }}"
        alt="A person with orange fur and long messy white hair crouches to the ground with a look on their face that could be anger, or determination. A translucent ghostly dingo stands behind them, the both stare directly at you with an unwavering gaze. The background is a deep blue and purple, with the ground an intense magenta">
   <p>Everything I've buried within me was buried alive.</p>
 
