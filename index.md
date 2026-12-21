@@ -17,7 +17,7 @@ description: Archive of Works
     <h2 id="about-title">About</h2>
     <p>I am a self-taught Wiradjuri artist living and making on the unceded land of Wurundjeri Woi-wurrung people. I have been creating art since childhood, and in 2025 I shared my work with the public for the first time. </p>
     <p>I am exploring the terror of connection, somatic symbiosis and the reality of transformation.</p>
-    <a class="text-link" href="m{{ 'artworks/contact-me.md' | relative_url }}">Say hello <span aria-hidden="true">↗</span></a>
+    <a class="text-link" href="m{{ 'artworks/contact-me.md' | relative_url }}">contact me <span aria-hidden="true">↗</span></a>
   </div>
 </section>
 
