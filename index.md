@@ -68,10 +68,9 @@ description: Archive of Works
       </a>
     </article>
             <article class="art-card">
-              <p class="eyebrow">see more</p>
       <a class="art-link" href="{{ '/artworks/bite-the-hand' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/bite the hand med.jpg' | relative_url }}" alt="A green wolf is caught by many strings of red barbed wire. The wolf is struggling against the binds, skinny and hungry with ribs showing, and saliva leaving its mouth. He has large teeth and claws, but weak from hunger and caught in the barbed wire, they're of no use. The background is mottled yellow, orange and red.">
-        <div class="art-caption"><h3>Bite The Hand (that starves you)</h3><p>watercolour on paper · 2026</p></div>
+        <div class="art-caption"><div><h3>Bite The Hand (that starves you)</h3><a class="eyebrow">more info</a></div><p>watercolour on paper · 2026</p></div>
       </a>
     </article>
             <article class="art-card">
