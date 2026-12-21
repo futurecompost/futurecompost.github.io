@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Contact Me
-permalink: /artworks/contact-me
+permalink: /contact
 ---
 
 <section class="about-section contact-section" aria-labelledby="about-title">
