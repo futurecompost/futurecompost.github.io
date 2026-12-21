@@ -15,9 +15,8 @@ description: Archive of Works
 <section class="about-section" id="about" aria-labelledby="about-title">
   <div>
     <h2 id="about-title">About</h2>
-    <p>Self-taught Wiradjuri artist living and making on the unceded land of Wurundjeri Woi-wurrung people. I have been creating art since childhood, and in 2025 I shared my work with the public for the first time. 
-      ---
-    I am exploring the terror of connection, somatic symbiosis and the reality of transformation.</p>
+    <p>I am a self-taught Wiradjuri artist living and making on the unceded land of Wurundjeri Woi-wurrung people. I have been creating art since childhood, and in 2025 I shared my work with the public for the first time. </p>
+    <p>I am exploring the terror of connection, somatic symbiosis and the reality of transformation.</p>
     <a class="text-link" href="mailto:heychariepaints@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
   </div>
 </section>
