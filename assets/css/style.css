@@ -159,3 +159,10 @@ h1, h2, h3, p { margin-top: 0; }
     grid-template-columns: 1fr;
   }
 }
+
+.contact-section .contact-content { width: 100%; }
+.contact-section h1 { margin: 0 0 2rem; font-family: var(--serif); font-size: clamp(2.5rem, 5vw, 4rem); }
+.contact-section .contact-group + .contact-group { margin-top: 2rem; }
+.contact-section h2 { margin-bottom: .75rem; font-family: var(--serif); font-size: 1.5rem; }
+.contact-section .contact-links { display: flex; flex-wrap: wrap; gap: .75rem; }
+.contact-section .text-link { margin-top: 0; overflow-wrap: anywhere; }
