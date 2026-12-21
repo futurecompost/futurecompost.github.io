@@ -25,6 +25,7 @@ permalink: /contact/
       <div class="contact-links">
         <a class="text-link" href="https://www.jumpleft.com.au/contact">Jump Left<span aria-hidden="true">↗</span></a>
       </div>
+      </div>
     </div>
   </div>
 </section>
