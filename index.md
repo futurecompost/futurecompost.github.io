@@ -24,25 +24,29 @@ description: Archive of Works
     <article class="art-card">
       <a class="art-link" href="{{ '/artworks/digiti-dei' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/Charlie_1_cropped_2026 copy Large.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
-        <div class="art-caption"><h3>Digiti Dei</h3><p>acrylic on wooden board · 2026</p></div>
+        <div class="art-caption"><div><h3>Digiti Dei</h3><a class="eyebrow">more info</a>
+          </div><p>acrylic on wooden board · 2026</p></div>
       </a>
     </article>
         <article class="art-card">
       <a class="art-link" href="{{ '/artworks/stay-strapped-2' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/Charlie_2_cropped_2026 copy Large.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
-        <div class="art-caption"><h3>Stay Strapped 2</h3><p>acrylic on wooden board · 2026</p></div>
+        <div class="art-caption"><div><h3>Stay Strapped 2</h3><a class="eyebrow">more info</a>
+          </div><p>acrylic on wooden board · 2026</p></div>
       </a>
     </article>
     <article class="art-card">
       <a class="art-link" href="{{ '/artworks/released' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/Charlie_3_cropped_2026 copy Large.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
-        <div class="art-caption"><h3>Released</h3><p>acrylic on wooden board · 2026</p></div>
+        <div class="art-caption"><div><h3>Released</h3><a class="eyebrow">more info</a>
+          </div><p>acrylic on wooden board · 2026</p></div>
       </a>
     </article>
         <article class="art-card">
       <a class="art-link" href="{{ '/artworks/stay-strapped-1' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/Charlie-1_1B3A0523 SEP 26_cropped_72dpi copy Medium.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
-        <div class="art-caption"><h3>Stay Strapped 1</h3><p>acrylic on canvas · 2026</p></div>
+        <div class="art-caption"><div><h3>Stay Strapped 1</h3><a class="eyebrow">more info</a>
+          </div><p>acrylic on canvas · 2026</p></div>
       </a>
     </article>
         <article class="art-card">
