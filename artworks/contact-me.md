@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Where To Find Me
+title: Contact Me
 permalink: /artworks/contact-me
 ---
 
