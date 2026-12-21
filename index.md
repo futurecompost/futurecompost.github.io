@@ -21,6 +21,12 @@ description: Archive of Works
     <p></p>
   </div>
   <div class="gallery">
+        <article class="art-card">
+      <a class="art-link" href="{{ '/artworks/stay-strapped-2' | relative_url }}">
+        <img class="art-image" src="{{ 'assets/images/Charlie_2_cropped_2026 copy Large.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <div class="art-caption"><h3>Stay Strapped 2</h3><p>acrylic on wooden board · 2026</p></div>
+      </a>
+    </article>
     <article class="art-card">
       <a class="art-link" href="{{ '/artworks/released' | relative_url }}">
         <img class="art-image" src="{{ 'assets/images/Charlie_3_cropped_2026 copy Large.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
