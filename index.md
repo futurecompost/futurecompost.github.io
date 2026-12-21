@@ -43,7 +43,7 @@ description: Archive of Works
         <div class="art-caption">
   <div>
     <h3>Autoexhumation</h3>
-    <p class="eyebrow">more info</p>
+    <a class="eyebrow" href="{{ '/artworks/autoexhumation/' | relative_url }}">more info</a>
   </div>
   <p>acrylic on wooden board · 2026</p>
 </div>
