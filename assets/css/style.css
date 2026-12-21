@@ -129,3 +129,13 @@ h1, h2, h3, p { margin-top: 0; }
   width: 100%;
   height: auto;
 }
+.contact-section {
+  grid-template-columns: 1fr;
+  max-width: 700px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.contact-section::before {
+  content: 'CONTACT.TXT';
+}
