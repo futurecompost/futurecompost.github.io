@@ -7,6 +7,7 @@ description: Archive of Works
 <section class="hero" aria-labelledby="hero-title">
   <p class="eyebrow">seeking</p>
   <h1 id="hero-title">Charlie.<br><span></span></h1>
+  <img class="art-image" src="{{ 'assets/images/charliename2orange1000.jpg' | relative_url }}" alt="Describe what can be seen in the painting">
   <p class="intro"></p>
   <a class="button" href="#gallery">archive <span aria-hidden="true">↓</span></a>
   <span class="hero-mark" aria-hidden="true"></span>
