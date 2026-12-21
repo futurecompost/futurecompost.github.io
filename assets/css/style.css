@@ -94,8 +94,8 @@ h1, h2, h3, p { margin-top: 0; }
   .section-heading { display: block; }
   .section-heading > p { margin-top: 1rem; }
   .gallery { gap: 1.5rem 1rem; }
-  .art-caption { gap: .35rem; }
-  .art-caption > p { font-size: .68rem; }
+  .art-caption { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
+  .art-caption > p { grid-column: 1; grid-row: 2; max-width: none; margin-top: .2rem; font-size: .68rem; text-align: left; }
   .art-caption h3 { font-size: 1rem; }
   .about-section { grid-template-columns: 1fr; gap: 1rem; margin: 3rem 5vw; padding: 4rem 5vw 2.5rem; }
   .about-section::before { margin: 0; }
