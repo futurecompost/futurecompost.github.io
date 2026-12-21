@@ -21,8 +21,21 @@ a { color: inherit; }
 .wordmark { font-size: 1.15rem; font-weight: 700; text-decoration: none; letter-spacing: -.04em; }
 .wordmark span, .about-mark span { color: var(--accent); }
 nav { display: flex; gap: 2rem; }
-nav a, .site-footer a { font-size: .88rem; text-decoration: none; }
-nav a:hover, .site-footer a:hover, .text-link:hover { color: var(--accent); }
+nav a {
+  display: inline-block;
+  padding: .55rem .9rem;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  background: var(--paper);
+  font-size: .88rem;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  background: var(--ink);
+  color: var(--paper);
+}
 .hero { position: relative; overflow: hidden; padding: 8rem 12vw 7rem; }
 .eyebrow { margin: 0 0 1rem; color: var(--accent); font-size: .73rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 h1, h2, h3, p { margin-top: 0; }
