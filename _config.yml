@@ -1,0 +1,12 @@
+title: Hey Charlie Paints
+description: An online portfolio of Charlie's artwork.
+url: "https://futurecompost.github.io"
+baseurl: ""
+
+markdown: kramdown
+plugins: []
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
