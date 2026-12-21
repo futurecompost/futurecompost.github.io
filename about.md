@@ -1,7 +1,7 @@
 ---
 layout: default
 title: About Me
-permalink: /artworks/about
+permalink: /about
 ---
 
 <section class="about-section" id="about" aria-labelledby="about-title">
