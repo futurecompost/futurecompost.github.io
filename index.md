@@ -23,14 +23,14 @@ description: Archive of Works
   <div class="gallery">
     <article class="art-card">
       <a class="art-link" href="{{ '/artworks/digiti-dei' | relative_url }}">
-        <img class="art-image" src="{{ 'assets/images/Charlie_1_cropped_2026 copy Large.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <img class="art-image" src="{{ 'assets/images/Charlie_1_cropped_2026 copy Large.jpeg' | relative_url }}" alt="A yellow and orange hand pointing index and middle finger straight up with the palm facing the viewer. there are lines of light radiating from the tips of the index and middle finger, with a dark green and blue background.">
         <div class="art-caption"><div><h3>Digiti Dei</h3><a class="eyebrow">more info</a>
           </div><p>acrylic on wooden board · 2026</p></div>
       </a>
     </article>
         <article class="art-card">
       <a class="art-link" href="{{ '/artworks/stay-strapped-2' | relative_url }}">
-        <img class="art-image" src="{{ 'assets/images/Charlie_2_cropped_2026 copy Large.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <img class="art-image" src="{{ 'assets/images/Charlie_2_cropped_2026 copy Large.jpeg' | relative_url }}" alt="An orange abstracted body, showing from shoulders down to mid thigh facing the viewer. They are wearing a purple strap harness and have teal pubic and thigh hair, going up to their stomach, and hair around their nipples. Their arms are reaching up to show teal under arm hair.">
         <div class="art-caption"><div><h3>Stay Strapped 2</h3><a class="eyebrow">more info</a>
           </div><p>acrylic on wooden board · 2026</p></div>
       </a>
