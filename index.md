@@ -37,7 +37,7 @@ description: Archive of Works
     </article>
     <article class="art-card">
       <a class="art-link" href="{{ '/artworks/released' | relative_url }}">
-        <img class="art-image" src="{{ 'assets/images/Charlie_3_cropped_2026 copy Large.jpeg' | relative_url }}" alt="Describe what can be seen in the painting">
+        <img class="art-image" src="{{ 'assets/images/Charlie_3_cropped_2026 copy Large.jpeg' | relative_url }}" alt="On a background of light wood grain a lower torso with legs bent at the knee repeat in a spiral as they get smaller. There are fingers radiating from the top of the half torso that shift and morph as an eyeball bursts from it. The final eye drips down into the first large leg. This creates a spiral with fluid wavy brush strokes in yellow, orange, brown and pink.">
         <div class="art-caption"><div><h3>Released</h3><a class="eyebrow">more info</a>
           </div><p>acrylic on wooden board · 2026</p></div>
       </a>
